@@ -5,7 +5,7 @@ import re
 import sys
 import time
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
